@@ -90,6 +90,12 @@ xcodegen generate
 # Build (Debug)
 xcodebuild build -scheme FolderArt -destination 'platform=macOS'
 
+# Build for distribution (Release, Apple Silicon + Intel)
+xcodebuild build -scheme FolderArt -configuration Release \
+  -destination 'generic/platform=macOS' -derivedDataPath build \
+  ARCHS="arm64 x86_64" ONLY_ACTIVE_ARCH=NO
+lipo -archs build/Build/Products/Release/FolderArt.app/Contents/MacOS/FolderArt  # x86_64 arm64
+
 # Test
 xcodebuild test -scheme FolderArt -destination 'platform=macOS'
 ```
@@ -281,6 +287,12 @@ xcodegen generate
 
 # ビルド（Debug）
 xcodebuild build -scheme FolderArt -destination 'platform=macOS'
+
+# 配布用のビルド（Release、Apple Silicon と Intel の両対応）
+xcodebuild build -scheme FolderArt -configuration Release \
+  -destination 'generic/platform=macOS' -derivedDataPath build \
+  ARCHS="arm64 x86_64" ONLY_ACTIVE_ARCH=NO
+lipo -archs build/Build/Products/Release/FolderArt.app/Contents/MacOS/FolderArt  # x86_64 arm64
 
 # テスト
 xcodebuild test -scheme FolderArt -destination 'platform=macOS'
