@@ -68,11 +68,16 @@ A macOS app that changes folder icons by compositing a custom image onto the sta
 
 #### Use the prebuilt .app
 
-1. Download `FolderArt.app`
-2. Move it to the `/Applications` folder
-3. For the first launch, **right-click → Open → "Open"**
+1. Download the `.zip` file from the [latest release](https://github.com/annrie/FolderArt/releases/latest) (Intel and Apple Silicon).
+2. Unzip it and drag FolderArt into your Applications folder.
+3. Follow "First launch" below to open it.
 
-> **Note:** Notarization is not yet supported, so the right-click launch is needed only the first time.
+#### First launch
+
+FolderArt is not notarized by Apple, so macOS blocks it the first time you open it. Close the warning, then follow the steps below. After that, it opens normally.
+
+- **macOS 15 or later:** Open System Settings > Privacy & Security, scroll down to Security, and click "Open Anyway". Click "Open Anyway" again in the confirmation window, then enter your login password. The button in System Settings is available for about an hour after you try to open the app.
+- **macOS 14 or earlier:** Right-click the app and choose "Open".
 
 #### Build from source
 
@@ -266,11 +271,16 @@ macOS のフォルダーアイコンにカスタム画像を合成してアイ�
 
 #### ビルド済み .app を使う
 
-1. `FolderArt.app` をダウンロード
-2. `/Applications` フォルダーへ移動
-3. 初回起動は **右クリック → 開く → 「開く」** で起動
+1. [最新版のページ](https://github.com/annrie/FolderArt/releases/latest)から、`.zip` のファイルをダウンロードします（Intel / Apple Silicon 共通）。
+2. 展開して、FolderArt を「アプリケーション」フォルダーに入れます。
+3. 下の「初回の起動」のとおりに開きます。
 
-> **Note:** 現時点では Notarize 未対応のため、初回のみ右クリックからの起動が必要です。
+#### 初回の起動
+
+FolderArt は Apple の公証を受けていないため、最初に開くと macOS に止められます。警告を閉じてから、次のとおりに開いてください。2 回目からは普通に開けます。
+
+- **macOS 15 以降:** 「システム設定」→「プライバシーとセキュリティ」を開き、下のほうの「セキュリティ」で「このまま開く」を押します。確認の画面でもう一度「このまま開く」を押し、ログインパスワードを入力します。設定にボタンが出るのは、アプリを開こうとしてから約 1 時間です。
+- **macOS 14 以前:** アプリを右クリックして「開く」を選びます。
 
 #### ソースからビルドする
 
